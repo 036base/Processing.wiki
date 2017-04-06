@@ -1,5 +1,14 @@
 Welcome to the Processing wiki!
-# 参考サイト
+## Issuesステータス
+### bug         : バグ
+### duplicate   : 重複
+### enhancement : 強化
+### help wanted : 要望
+### invalid     : 却下
+### quesstion   : 質問
+### wontfix     : 終了
+***
+## 参考サイト
 ### [チームラボ](http://www.team-lab.com/)
 ### [おえかきすいそう-ピクチャリウム](http://www.takaratomy-arts.co.jp/specials/suisou/)
 ### [シャッフルぬりえ](http://picoton.com/project/ugokunurie/)
